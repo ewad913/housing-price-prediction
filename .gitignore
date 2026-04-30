@@ -1,0 +1,11 @@
+# Data files (not to be versioned — download from Kaggle)
+train.csv
+test.csv
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
